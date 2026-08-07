@@ -1,69 +1,131 @@
-﻿# CRM360 Marketing Website
+# CRM360 – Premium SaaS CRM Landing Page
 
-CRM360 is a premium SaaS landing page for a modern CRM platform covering sales, HRMS, invoicing, integrations, reporting, and automation. The project is built with Next.js 15 App Router, TypeScript, Tailwind CSS, Framer Motion, and GSAP, with a focus on polished UI, responsive behavior, accessibility, SEO, and production readiness.
+A modern, responsive SaaS marketing website for **CRM360**, a cloud-based CRM platform that helps businesses manage **Sales, Lead Management, HRMS, Invoicing, Integrations, and Reporting** from a single dashboard.
 
-## Highlights
+Built with **Next.js 15**, **TypeScript**, **Tailwind CSS**, **GSAP**, and **Framer Motion**, with a strong focus on performance, accessibility, SEO, and production-ready architecture.
 
-- Premium SaaS landing page for a CRM product
-- Sticky responsive navbar with mobile menu
-- Animated hero with CRM dashboard mockup, floating KPI cards, CTAs, and video modal
-- Trusted-by marquee, feature cards, integrations grid, workflow timeline, dashboard preview, benefits, statistics, testimonials, pricing, FAQ, contact, and footer
-- Functional contact form with React Hook Form, Zod validation, loading state, success state, and API route
-- Functional newsletter signup with validation and API route
-- GSAP ScrollTrigger animations with scoped cleanup and reduced-motion handling
-- Framer Motion reveals, hover states, modal animation, accordion animation, and carousel behavior
-- SEO metadata, Open Graph image route, Twitter cards, JSON-LD, favicon, robots config, and sitemap
-- Responsive design for desktop, tablet, and mobile screens
+---
 
-## Tech Stack
+## 🚀 Live Demo
 
-- Next.js 15 App Router
+🌐 https://your-vercel-url.vercel.app
+
+---
+
+## ✨ Features
+
+### CRM Modules
+- Lead Management
+- HRMS
+- Invoicing
+- Sales Dashboard
+- Workflow Automation
+- Third-party Integrations
+
+### UI & UX
+- Premium SaaS Landing Page
+- Fully Responsive Design
+- Glassmorphism UI
+- Interactive Dashboard Preview
+- Smooth Scrolling Experience
+
+### Animations
+- GSAP ScrollTrigger Animations
+- Framer Motion Page Transitions
+- Scroll Reveal Effects
+- Hover & Micro Interactions
+- Animated Counters
+
+### Forms
+- Contact Form
+- Newsletter Subscription
+- React Hook Form + Zod Validation
+
+### SEO & Accessibility
+- Dynamic Metadata
+- Open Graph & Twitter Cards
+- JSON-LD Structured Data
+- Sitemap
+- Semantic HTML
+- Keyboard Navigation
+- Reduced Motion Support
+
+---
+
+## 🛠 Tech Stack
+
+- Next.js 15 (App Router)
 - React 19
 - TypeScript
 - Tailwind CSS
+- GSAP
 - Framer Motion
-- GSAP + ScrollTrigger
-- Lucide React
 - React Hook Form
 - Zod
-- ESLint
+- Lucide React
 
-## Getting Started
+---
 
-Install dependencies:
+## 📂 Project Structure
+
+```text
+app/
+components/
+  sections/
+  ui/
+hooks/
+lib/
+public/
+```
+
+---
+
+## ⚡ Getting Started
+
+Clone the repository
+
+```bash
+git clone https://github.com/maulik-pandor52/crm360-marketing-site.git
+```
+
+Install dependencies
 
 ```bash
 npm install
 ```
 
-Run the development server:
+Start the development server
 
 ```bash
 npm run dev
 ```
 
-Open the app:
+Open
 
-```text
+```
 http://localhost:3000
 ```
 
-## Environment Variables
+---
 
-Create a `.env.local` file when you need deployment-specific URLs:
+## 🔧 Environment Variables
+
+Create a `.env.local` file.
 
 ```env
-NEXT_PUBLIC_SITE_URL=https://crm360.io
+NEXT_PUBLIC_SITE_URL=https://your-domain.com
 NEXT_PUBLIC_DEMO_VIDEO_URL=https://www.youtube.com/watch?v=YOUR_VIDEO_ID
 ```
 
-`NEXT_PUBLIC_DEMO_VIDEO_URL` also supports local files placed in `public`, for example:
+For a local video:
 
 ```env
 NEXT_PUBLIC_DEMO_VIDEO_URL=/videos/demo.mp4
 ```
 
-## Available Scripts
+---
+
+## 📜 Available Scripts
 
 ```bash
 npm run dev
@@ -73,102 +135,49 @@ npm run build
 npm run start
 ```
 
-## Production Checks
+---
 
-Before submission or deployment, run:
+## 🎯 Key Highlights
+
+- Modular and reusable component architecture
+- Dynamic imports for better performance
+- Production-ready folder structure
+- Optimized SEO with Metadata API
+- Responsive across desktop, tablet, and mobile
+- Accessible components with keyboard support
+- GSAP + Framer Motion integration
+- Type-safe code using TypeScript
+
+---
+
+## 🚀 Deployment
+
+Deploy easily using **Vercel**.
 
 ```bash
-npm run lint
-npm run typecheck
 npm run build
 ```
 
-## Project Structure
+Make sure the following checks pass before deployment:
 
-```text
-app/
-  api/
-    contact/route.ts
-    newsletter/route.ts
-  globals.css
-  icon.png
-  layout.tsx
-  opengraph-image.tsx
-  page.tsx
-  sitemap.ts
-components/
-  landing-page.tsx
-  sections/
-    benefits.tsx
-    contact.tsx
-    dashboard-preview.tsx
-    faq.tsx
-    features.tsx
-    footer.tsx
-    hero.tsx
-    integrations.tsx
-    navbar.tsx
-    pricing.tsx
-    stats.tsx
-    testimonials.tsx
-    trusted-by.tsx
-    workflow-timeline.tsx
-  ui/
-    animated-counter.tsx
-    button.tsx
-    cursor-spotlight.tsx
-    glass-card.tsx
-    motion-provider.tsx
-    reveal.tsx
-    scroll-progress.tsx
-    section-heading.tsx
-hooks/
-  use-gsap.ts
-lib/
-  site-data.ts
-  utils.ts
-  validation.ts
-public/
-  avatars/
+- ✅ ESLint
+- ✅ TypeScript
+- ✅ Production Build
+
+---
+
+## 📸 Preview
+
+> Add a screenshot of the landing page here after deployment.
+
+```
+![CRM360 Preview](./public/preview.png)
 ```
 
-## Key Implementation Details
+---
 
-### Forms
+## 👨‍💻 Author
 
-The contact form uses React Hook Form and Zod validation. Submissions are posted to `app/api/contact/route.ts`, which validates the request and returns a success response. The newsletter form follows the same pattern through `app/api/newsletter/route.ts`.
+**Maulik Pandor**
 
-### Animations
-
-Framer Motion handles hero reveals, card motion, hover effects, FAQ accordion behavior, the video modal, and testimonial carousel motion. GSAP powers ScrollTrigger-based parallax, section reveals, connector animation, horizontal workflow movement, dashboard reveals, floating hero cards, and animated counters.
-
-Animations respect `prefers-reduced-motion` through the global Motion config, CSS fallback rules, and GSAP setup options.
-
-### SEO
-
-The project includes metadata in `app/layout.tsx`, a generated Open Graph image in `app/opengraph-image.tsx`, a favicon at `app/icon.png`, JSON-LD structured data, robots metadata, Twitter cards, canonical URL support, and `app/sitemap.ts`.
-
-### Accessibility
-
-The project includes semantic sections, labeled forms, validation states, keyboard-friendly FAQ controls, responsive mobile navigation ARIA attributes, focus-visible styles, a focus-managed video modal, and reduced-motion support.
-
-## Deployment
-
-The project is ready for Vercel or any platform that supports Next.js.
-
-For Vercel:
-
-1. Push the project to a Git repository.
-2. Import the repository in Vercel.
-3. Add environment variables if needed.
-4. Deploy with the default Next.js settings.
-
-## Brand Palette
-
-```text
-Primary:   #2563EB
-Secondary: #06B6D4
-Accent:    #8B5CF6
-Background:#F8FAFC
-Text:      #0F172A
-```
+GitHub: https://github.com/maulik-pandor52
