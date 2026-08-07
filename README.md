@@ -8,7 +8,7 @@ Built with **Next.js 15**, **TypeScript**, **Tailwind CSS**, **GSAP**, and **Fra
 
 ## 🚀 Live Demo
 
-🌐 https://your-vercel-url.vercel.app
+🌐 https://crm360-marketing-site.vercel.app/
 
 ---
 
@@ -168,12 +168,9 @@ Make sure the following checks pass before deployment:
 
 ## 📸 Preview
 
-> Add a screenshot of the landing page here after deployment.
+[![CRM360 Preview](./public/preview.png)](https://crm360-marketing-site.vercel.app/)
 
-```
-![CRM360 Preview](./public/preview.png)
-```
-
+> Click the image to open the live demo.
 ---
 
 ## 👨‍💻 Author
